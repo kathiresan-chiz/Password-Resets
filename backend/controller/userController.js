@@ -92,7 +92,7 @@ const userController = {
                 from: 'youremail@gmail.com',
                 to: email,
                 subject: 'Reset Password',
-                text: `https://task12-password-reset.netlify.app/reset-password/${token}`
+                text: `https://passrestflow.netlify.app/reset-password/${token}`
             };
 
             transporter.sendMail(mailOptions, function (error, info) {

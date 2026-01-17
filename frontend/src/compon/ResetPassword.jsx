@@ -16,7 +16,7 @@ const ResetPassword = () => {
         e.preventDefault();
         setLoading(true); 
 
-        axios.post("https://password-reset-byp3.onrender.com/auth/reset-password/" + token, {
+        axios.post("https://password-resets-88d2.onrender.com/auth/reset-password/" + token, {
             password
         })
             .then(response => {

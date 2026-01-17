@@ -13,7 +13,7 @@ const ForgotPassword = () => {
         setLoading(true); 
 
         axios
-            .post("https://password-reset-byp3.onrender.com/auth/Forgot-Password", { email })
+            .post("https://password-resets-88d2.onrender.com/auth/Forgot-Password", { email })
             .then((response) => {
                 setLoading(false);  
                 alert(response.data.message);
